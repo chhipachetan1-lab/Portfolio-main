@@ -3,7 +3,7 @@
 A centralized portfolio showcasing my web development lab assignments, UI components, CSS animations, and layout experiments built with HTML5, CSS3, and frontend web fundamentals.
 
 ---
-
+Preview:{https://chhipachetan1-lab.github.io/Portfolio-main/}
 ## 📂 Assignments & Modules Included
 
 * **🎨 CSS Animation (`Css-Animation`):** Keyframe animations, transitions, and motion effects.
